@@ -147,7 +147,7 @@
     "temporal_scope": "Published in 2023 (Mendeley Data v6, 2023-09-18); captured on Hashemieh Boulevard, Mashhad, Iran"
   },
   "quality_assurance": {
-    "annotation_quality": "Pixel-level binary crack masks (3024x4032) paired with 130 parent asphalt pavement images in the Mendeley Data v6 release (119 of 130 JPEG files carry EXIF orientation tag 6 to match the 3024x4032 portrait mask dimensions).",
+    "annotation_quality": "Pixel-level binary crack masks (3024x4032) paired with 130 parent asphalt pavement images in the Mendeley Data v6 release.",
     "inter_annotator_agreement": "Not reported",
     "review_status": "Published dataset"
   },
