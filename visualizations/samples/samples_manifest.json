@@ -2,7 +2,7 @@
   "samples": [
     {
       "file": "sample_01_c1_crack.jpg",
-      "source": "D:/PhD/Datasets/segmentation/SUT-Crack/images\\124.jpg",
+      "source": "124.jpg",
       "classes": [
         "crack"
       ],
@@ -28,7 +28,7 @@
     },
     {
       "file": "sample_02_c1_crack.jpg",
-      "source": "D:/PhD/Datasets/segmentation/SUT-Crack/images\\104.jpg",
+      "source": "104.jpg",
       "classes": [
         "crack"
       ],
@@ -54,7 +54,7 @@
     },
     {
       "file": "sample_03_c1_crack.jpg",
-      "source": "D:/PhD/Datasets/segmentation/SUT-Crack/images\\6.jpg",
+      "source": "6.jpg",
       "classes": [
         "crack"
       ],
@@ -80,7 +80,7 @@
     },
     {
       "file": "sample_04_c1_crack.jpg",
-      "source": "D:/PhD/Datasets/segmentation/SUT-Crack/images\\47.jpg",
+      "source": "47.jpg",
       "classes": [
         "crack"
       ],
@@ -106,7 +106,7 @@
     },
     {
       "file": "sample_05_c1_crack.jpg",
-      "source": "D:/PhD/Datasets/segmentation/SUT-Crack/images\\21.jpg",
+      "source": "21.jpg",
       "classes": [
         "crack"
       ],
@@ -131,7 +131,7 @@
     },
     {
       "file": "sample_06_c1_crack.jpg",
-      "source": "D:/PhD/Datasets/segmentation/SUT-Crack/images\\34.jpg",
+      "source": "34.jpg",
       "classes": [
         "crack"
       ],
@@ -157,7 +157,7 @@
     },
     {
       "file": "sample_07_c1_crack.jpg",
-      "source": "D:/PhD/Datasets/segmentation/SUT-Crack/images\\29.jpg",
+      "source": "29.jpg",
       "classes": [
         "crack"
       ],
@@ -183,7 +183,7 @@
     },
     {
       "file": "sample_08_c1_crack.jpg",
-      "source": "D:/PhD/Datasets/segmentation/SUT-Crack/images\\32.jpg",
+      "source": "32.jpg",
       "classes": [
         "crack"
       ],
@@ -209,7 +209,7 @@
     },
     {
       "file": "sample_09_c1_crack.jpg",
-      "source": "D:/PhD/Datasets/segmentation/SUT-Crack/images\\12.jpg",
+      "source": "12.jpg",
       "classes": [
         "crack"
       ],
@@ -235,7 +235,7 @@
     },
     {
       "file": "sample_10_c1_crack.jpg",
-      "source": "D:/PhD/Datasets/segmentation/SUT-Crack/images\\3.jpg",
+      "source": "3.jpg",
       "classes": [
         "crack"
       ],
